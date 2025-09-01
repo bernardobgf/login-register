@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.gradient-background {
+    background: linear-gradient(336deg, #f27fb9, #cbc8d4, #3a81f3);
+    background-size: 180% 180%;
+    animation: gradient-animation 24s ease infinite;
+    background-repeat: no-repeat;
+}
+
+@keyframes gradient-animation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    } }
+
+
+.container{
+    margin: 0 15px;
+}
+
+.form-box{
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.2);
+    display: none;
+}
+
+.form-box.active{
+    display:block;
+}
+
+h2{
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input, select{
+    width: 100%;
+    padding: 12px;
+    background: #eef;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background: rgb(163, 163, 255);
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 15px;
+    color: #fff;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.5s;
+}
+
+button:hover{
+    background: rgb(202, 202, 255);
+}
+
+p{
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p a {
+    color: rgb(65, 65, 255);
+    text-decoration: none;
+}
+
+p a:hover{
+    text-decoration: underline;
+}
+
+.error-message{
+    padding: 10px;
+    background: #ffc2cd;
+    border-radius: 5px;
+    font-size: 15px;
+    color: rgb(221, 0, 26);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1{
+    font-size: 50px;
+}
+
+span{
+    color: #3a81f3;
+}
+
+box .p{
+    font-size: 25px;
+}
+
+.box button{
+    display: block;
+    width: 300px;
+    margin: 0 auto;
+}
